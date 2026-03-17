@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AnandChowdhary//calendar-link//EN
+BEGIN:VEVENT
+DTSTART:20260912T000000Z
+DTEND:20260915T000000Z
+DTSTAMP:20260317T144628Z
+SUMMARY:Le Salon Du Vélo à Lyon
+DESCRIPTION:À Lyon, le vélo se vit. Sur les berges, dans les montées, au boulot, en compétition, chaque Lyonnais a sa façon de pédaler, mais tous partagent la même passion. Cette passion méritait son rendez-vous.
+LOCATION:13 Bis Quai Rambaud, 69002 Lyon
+UID:12082
+END:VEVENT
+END:VCALENDAR
